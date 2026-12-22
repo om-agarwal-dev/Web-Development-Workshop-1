@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            form
+        </title>
+    </head>
+    
+    <body class="size">
+        <h1 class="size">
+            <b>Hotel Room Booking Form</b>
+        </h1>
+        <form class="size" >
+            <lable for="fullname">
+                Full Name:
+            </lable>
+            <input type="text" id="fullname" name="fullname"><br><br>
+           <lable for="email">
+                Email:
+            </lable>
+            <input type="text" id="email" name="email"><br><br>
+            <lable for="Phone">
+                Phone:
+            </lable>
+            <input type="text" id="Phone" name="Phone"><br><br>
+            <lable for="Check-in Date">
+                Check-in Date:
+            </lable>
+            <input type="date" id="Check-in Date" name="Check-in Date"><br><br>
+                </select>
+                <lable for="Check-out Date">
+                Check-out Date:
+            </lable>
+            <input type="date" id="Check-out Date" name="Check-out Date"><br><br>
+                </select>
+            <lable for="Room Type">
+                Room Type:
+            </lable>
+            <select type="text" id="Room Type" name="Room Type"><br><br>
+                <option value="Single Room">Single Room</option>
+                <option value="Double Room">Double Room</option>
+                <option value="Suite">Suite</option>
+            </select><br><br>
+            <lable for="Number of Guests">
+                Number of Guests:
+            </lable>
+            <input type="number" id="Number of Guests" name="Number of Guests" min="1" max="10"><br><br>
+            <lable for="Special Request">
+                Special Request:
+            </lable><br>
+            <textarea id="Special Request" name="Special Request" rows="4" cols="10"></textarea>
+            <br><br>
+            <button type="Register">Book Now</button>
+            <button type="clear">Reset Form</button>
+        </form>
+    </body>
+</html>
+<style>
+h1{ 
+     text-align: center;}
+.size{
+    text-align: center;
+}
+body{
+    border: 2px solid black;
+    border-top-width: 5px;
+    padding: 20px;
+    width: 40%;
+    margin: 30px auto;
+}
+</style>
